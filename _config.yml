@@ -1,0 +1,21 @@
+# ===== 個人資料：先改這裡 =====
+title: Chih-Kai Yang
+name_zh: ""            # 中文姓名，留空就不顯示
+position: "Ph.D. student"
+description: Chih-Kai Yang works on large audio-language models at National Taiwan University.
+email: "f12921119@ntu.edu.tw"              # 例如 you@ntu.edu.tw，留空就不顯示
+photo: "/assets/img/profile.png"              # 例如 /assets/img/photo.jpg，留空會顯示姓名縮寫
+cv_pdf: "/assets/pdf/cv.pdf"             # 例如 /assets/pdf/cv.pdf，留空就不顯示下載按鈕
+
+links:                 # url 留空的項目不會顯示
+  - {name: Google Scholar, url: "https://scholar.google.com/citations?user=7M4UXU4AAAAJ"}
+  - {name: GitHub, url: "https://github.com/ckyang1124"}
+  - {name: X, url: "https://x.com/ckyang_1124"}
+  - {name: Hugging Face, url: ""}
+  - {name: LinkedIn, url: ""}
+
+# ===== 網站設定 =====
+url: "https://ckyang1124.github.io"
+baseurl: ""            # repo 名稱是 <帳號>.github.io 時留空
+permalink: pretty
+exclude: [README.md]

@@ -1,0 +1,27 @@
+---
+layout: default
+title: CV
+description: Curriculum vitae of Chih-Kai Yang.
+permalink: /cv/
+---
+<div class="cvhead">
+  <h1>Curriculum vitae</h1>
+  {% if site.cv_pdf != "" %}<a class="button" href="{{ site.cv_pdf | relative_url }}">Download PDF</a>{% endif %}
+</div>
+{% include links.html %}
+{% for s in site.data.cv %}
+<section class="row">
+  <h2>{{ s.title }}</h2>
+  <div>{% for i in s.items %}
+    <div class="item">
+      <p class="when">{% include todo.html text=i.when %}</p>
+      <div><h3>{% include todo.html text=i.what %}</h3>
+      {% if i.where %}<p>{{ i.where }}</p>{% endif %}{% if i.notes %}<ul class="notes">{% for n in i.notes %}<li>{{ n }}</li>{% endfor %}</ul>{% endif %}</div>
+    </div>{% endfor %}
+  </div>
+</section>
+{% endfor %}
+<section class="row">
+  <h2>Publications</h2>
+  <div><p class="note">* Equal contribution</p>{% for p in site.data.publications %}{% include pub.html p=p %}{% endfor %}</div>
+</section>

@@ -1,0 +1,199 @@
+# 新增論文：複製一段放到同年份最上面。網站的所有論文清單都由這個檔案產生。
+# topics 可用：interpretability / evaluation / trust / models
+# selected: true 會出現在首頁，需要 summary
+
+- title: "Uncovering Audio-Text Alignment in Large Audio-Language Models through Cross-Modal Concept Neurons"
+  authors: "Tzu-Quan Lin, Chih-Kai Yang, Yi-Cheng Lin, Hao Tang, Hung-yi Lee"
+  year: 2026
+  venue: "Preprint"
+  arxiv: "2610.28189"
+  topics: [interpretability]
+
+- title: "What Does LALM Post-training Learn? Rethinking Audio Understanding and Reasoning Capabilities"
+  authors: "Hua-Hsuan Chen, Xuanjun Chen, Wei-Chung Lu, Chih-Kai Yang, Yu-Xiang Lin, Sung-Feng Huang, Haibin Wu, Hung-yi Lee"
+  year: 2026
+  venue: "Preprint"
+  arxiv: "2610.19476"
+  topics: [evaluation]
+
+- title: "When Capabilities Fail to Compose: Diagnosing the Compositionality Gap in Large Audio-Language Models"
+  authors: "Chien-Feng Liu, Chih-Kai Yang, Bo-Han Feng, Yu-Hsuan Li Liang, Hung-yi Lee, Cheng-Fu Chou"
+  year: 2026
+  venue: "Preprint"
+  arxiv: "2609.36921"
+  topics: [evaluation]
+
+- title: "Toward Human-Aligned Judgement of Speech Emotion Similarity"
+  authors: "Yun-Shao Tsai, Yi-Cheng Lin*, Chih-Kai Yang*, Ho-Jung Cheng, Tsun-Yi Chang, Sheng-Wei Wu, Yi-Shan Chen, Hsiang-Chun Chang, Liang-Chieh Lee, Hung-yi Lee"
+  year: 2026
+  venue: "Preprint"
+  arxiv: "2609.32504"
+  topics: [evaluation]
+
+- title: "Enhancing How Large Audio-Language Models Hear: Identifying and Amplifying Acoustic Neurons in the Audio Encoder"
+  authors: "Yu-Han Huang, Chih-Kai Yang, Ke-Han Lu, An-Yu Cheng, Hung-yi Lee"
+  year: 2026
+  venue: "SLT 2026"
+  arxiv: "2607.11801"
+  topics: [interpretability]
+  selected: true
+  summary: "Finds the audio-encoder neurons that respond to acoustic information and amplifies a small set of them at inference, with no retraining or labels."
+
+- title: "All That Glitters Is Not Audio: Rethinking Text Priors and Audio Reliance in Audio-Language Evaluation"
+  authors: "Leonardo Haw-Yang Foo*, Chih-Kai Yang*, Chen-An Li, Ke-Han Lu, Hung-yi Lee"
+  year: 2026
+  venue: "Interspeech 2026"
+  arxiv: "2604.24401"
+  topics: [evaluation]
+
+- title: "How Auditory Knowledge in LLM Backbones Shapes Audio Language Models: A Holistic Evaluation"
+  authors: "Ke-Han Lu, Szu-Wei Fu, Chao-Han Huck Yang, Zhehuai Chen, Sung-Feng Huang, Chih-Kai Yang, Yi-Cheng Lin, Chi-Yuan Hsiao, Wenze Ren, En-Pei Hu, Yu-Han Huang, An-Yu Cheng, Cheng-Han Chiang, Yu Tsao, Yu-Chiang Frank Wang, Hung-yi Lee"
+  year: 2026
+  venue: "SLT 2026"
+  arxiv: "2603.19195"
+  topics: [evaluation]
+
+- title: "Nudging Hidden States: Training-Free Model Steering for Chain-of-Thought Reasoning in Large Audio-Language Models"
+  authors: "Lok-Lam Ieong*, Chia-Chien Chen*, Chih-Kai Yang*, Yu-Han Huang, An-Yu Cheng, Hung-yi Lee"
+  year: 2026
+  venue: "Interspeech 2026"
+  arxiv: "2603.14636"
+  topics: [interpretability]
+
+- title: "MUGEN: Evaluating and Improving Multi-audio Understanding of Large Audio-Language Models"
+  authors: "Chih-Kai Yang, Yun-Shao Tsai, Yu-Kai Guo, Ping-Le Tsai, Yen-Ting Piao, Hung-Wei Chen, Ting-Lin Hsiao, Yun-Man Hsu, Ke-Han Lu, Hung-yi Lee"
+  year: 2026
+  venue: "Interspeech 2026"
+  arxiv: "2603.09714"
+  topics: [evaluation]
+  links:
+    - {name: "Code", url: "https://github.com/danielqwer/MUGEN"}
+  selected: true
+  summary: "Tests understanding across several audio inputs at once, where accuracy drops as inputs are added; reordering the audio candidates helps."
+
+- title: "Emotional Damage: Investigating Safety Vulnerabilities of Large Audio-Language Models Under Speaker Emotional Variations"
+  authors: "Bo-Han Feng*, Chien-Feng Liu*, Yu-Hsuan Li Liang*, Chih-Kai Yang*, Szu-Wei Fu, Zhehuai Chen, Ke-Han Lu, Sung-Feng Huang, Chao-Han Huck Yang, Yu-Chiang Frank Wang, Yun-Nung Chen, Hung-yi Lee"
+  year: 2026
+  venue: "ICASSP 2026"
+  arxiv: "2510.16893"
+  topics: [trust]
+
+- title: "DeSTA2.5-Audio: Toward General-Purpose Large Audio Language Model with Self-Generated Cross-Modal Alignment"
+  authors: "Ke-Han Lu, Zhehuai Chen, Szu-Wei Fu, Chao-Han Huck Yang, Sung-Feng Huang, Chih-Kai Yang, et al."
+  year: 2026
+  venue: "IEEE TASLP, 2026"
+  arxiv: "2507.02768"
+  topics: [models]
+  links:
+    - {name: "Code", url: "https://github.com/kehanlu/DeSTA2.5-Audio"}
+
+- title: "SAKE: Towards Editing Auditory Attribute Knowledge of Large Audio-Language Models"
+  authors: "Chih-Kai Yang, Yen-Ting Piao, Tzu-Wen Hsu, Szu-Wei Fu, Zhehuai Chen, Ke-Han Lu, Sung-Feng Huang, Chao-Han Huck Yang, Yu-Chiang Frank Wang, Yun-Nung Chen, Hung-yi Lee"
+  year: 2025
+  venue: "Preprint"
+  arxiv: "2510.16917"
+  topics: [interpretability, evaluation]
+  links:
+    - {name: "Code", url: "https://github.com/ckyang1124/SAKE"}
+  selected: true
+  summary: "A benchmark for editing what a model knows about auditory attributes, comparing eight editing methods on three models."
+
+- title: "AudioLens: A Closer Look at Auditory Attribute Perception of Large Audio-Language Models"
+  authors: "Chih-Kai Yang, Neo S. Ho, Yi-Jyun Lee, Hung-yi Lee"
+  year: 2025
+  venue: "ASRU 2025"
+  arxiv: "2506.05140"
+  topics: [interpretability]
+  links:
+    - {name: "Code", url: "https://github.com/ckyang1124/AudioLens"}
+  selected: true
+  summary: "Traces how attribute information evolves across layers and token positions, and relates it to whether recognition succeeds."
+
+- title: "Analyzing Mitigation Strategies for Catastrophic Forgetting in End-to-End Training of Spoken Language Models"
+  authors: "Chi-Yuan Hsiao, Ke-Han Lu, Kai-Wei Chang, Chih-Kai Yang, Wei-Chih Chen, Hung-yi Lee"
+  year: 2025
+  venue: "Interspeech 2025"
+  arxiv: "2505.17496"
+  topics: [models]
+
+- title: "Towards Holistic Evaluation of Large Audio-Language Models: A Comprehensive Survey"
+  authors: "Chih-Kai Yang, Neo S. Ho, Hung-yi Lee"
+  year: 2025
+  venue: "EMNLP 2025 (Main)"
+  arxiv: "2505.15957"
+  topics: [evaluation]
+  links:
+    - {name: "Paper list", url: "https://github.com/ckyang1124/LALM-Evaluation-Survey"}
+  selected: true
+  summary: "A survey and taxonomy that organizes the evaluation of large audio-language models along four dimensions."
+
+- title: "SAKURA: On the Multi-hop Reasoning of Large Audio-Language Models Based on Speech and Audio Information"
+  authors: "Chih-Kai Yang, Neo Ho, Yen-Ting Piao, Hung-yi Lee"
+  year: 2025
+  venue: "Interspeech 2025 (Oral)"
+  arxiv: "2505.13237"
+  topics: [evaluation]
+  links:
+    - {name: "Code", url: "https://github.com/ckyang1124/SAKURA"}
+  selected: true
+  summary: "Shows that models can extract the right information from audio and still fail to use it in multi-hop reasoning."
+
+- title: "A Preliminary Exploration with GPT-4o Voice Mode"
+  authors: "Yu-Xiang Lin, Chih-Kai Yang, Wei-Chih Chen, Chen-An Li, Chien-yu Huang, Xuanjun Chen, Hung-yi Lee"
+  year: 2025
+  venue: "Preprint"
+  arxiv: "2502.09940"
+  topics: [evaluation]
+
+- title: "Dynamic-SUPERB Phase-2: A Collaboratively Expanding Benchmark for Measuring the Capabilities of Spoken Language Models with 180 Tasks"
+  authors: "Chien-yu Huang, Wei-Chih Chen, Shu-wen Yang, et al., including Chih-Kai Yang"
+  year: 2025
+  venue: "ICLR 2025"
+  arxiv: "2411.05361"
+  topics: [evaluation]
+
+- title: "Building a Taiwanese Mandarin Spoken Language Model: A First Attempt"
+  authors: "Chih-Kai Yang, Yu-Kuan Fu, Chen-An Li, Yi-Cheng Lin, Yu-Xiang Lin, Wei-Chih Chen, et al."
+  year: 2024
+  venue: "Preprint"
+  arxiv: "2411.07111"
+  topics: [models]
+
+- title: "Speech-Copilot: Leveraging Large Language Models for Speech Processing via Task Decomposition, Modularization, and Program Generation"
+  authors: "Chun-Yi Kuan*, Chih-Kai Yang*, Wei-Ping Huang, Ke-Han Lu, Hung-yi Lee"
+  year: 2024
+  venue: "SLT 2024"
+  arxiv: "2407.09886"
+  topics: [models]
+
+- title: "Listen and Speak Fairly: A Study on Semantic Gender Bias in Speech Integrated Large Language Models"
+  authors: "Yi-Cheng Lin, Tzu-Quan Lin*, Chih-Kai Yang*, Ke-Han Lu*, Wei-Chih Chen*, Chun-Yi Kuan*, Hung-yi Lee"
+  year: 2024
+  venue: "SLT 2024"
+  arxiv: "2407.06957"
+  topics: [trust]
+
+- title: "Do Prompts Really Prompt? Exploring the Prompt Understanding Capability of Whisper"
+  authors: "Chih-Kai Yang, Kuan-Po Huang, Hung-yi Lee"
+  year: 2024
+  venue: "SLT 2024"
+  arxiv: "2406.05806"
+  topics: [evaluation]
+  links:
+    - {name: "Code", url: "https://github.com/ckyang1124/whisper_prompting"}
+
+- title: "Investigating Zero-Shot Generalizability on Mandarin-English Code-Switched ASR and Speech-to-text Translation of Recent Foundation Models with Self-Supervision and Weak Supervision"
+  authors: "Chih-Kai Yang*, Kuan-Po Huang*, Ke-Han Lu, Chun-Yi Kuan, Chi-Yuan Hsiao, Hung-yi Lee"
+  year: 2024
+  venue: "ICASSP 2024 SASB Workshop"
+  arxiv: "2401.00273"
+  topics: [evaluation]
+  links:
+    - {name: "Code", url: "https://github.com/ckyang1124/codeswitch_ASR_ST"}
+
+- title: "Zero Resource Code-switched Speech Benchmark Using Speech Utterance Pairs For Multiple Spoken Languages"
+  authors: "Kuan-Po Huang*, Chih-Kai Yang*, Yu-Kuan Fu, Ewan Dunbar, Hung-yi Lee"
+  year: 2024
+  venue: "ICASSP 2024"
+  arxiv: "2310.03018"
+  topics: [evaluation]

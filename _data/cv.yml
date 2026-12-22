@@ -1,0 +1,54 @@
+# 每個 section 有 title 與 items；item 可用 when / what / where / notes
+- title: Education
+  items:
+    - when: "Jan 2026 to present"
+      what: Ph.D. in Communication Engineering
+      where: National Taiwan University
+      notes: ["Advisor: Prof. Hung-yi Lee", "Direct pursuit of the Ph.D. degree", "M.S. student in the Graduate Institute of Electrical Engineering, Feb 2024 to Jan 2026"]
+    - when: "Sep 2019 to Jan 2024"
+      what: B.S. in Physics and Electrical Engineering
+      where: National Taiwan University
+      notes: ["Double major", "Overall GPA: 4.22/4.3"]
+- title: Research experience
+  items:
+    - when: "Feb 2024 to present"
+      what: Speech Processing and Machine Learning Laboratory
+      where: National Taiwan University
+      notes: ["Supervisor: Prof. Hung-yi Lee", "Speech processing, speech foundation models, and speech large language models"]
+    - when: "Jun to Aug 2023"
+      what: Summer research intern, Chinese Knowledge and Information Processing Lab
+      where: Institute of Information Science, Academia Sinica
+      notes: ["Parameter-efficient plug-in module to help large language models keep learning up-to-date knowledge"]
+- title: Tutorials
+  items:
+    - when: "Sep 2026"
+      what: On the Landscape of Spoken Language Models
+      where: Interspeech 2026, Sydney, Australia
+    - when: "Dec 2024"
+      what: Advancement in Fine-Tuning and Alignment Techniques of Large Language Models
+      where: TAAI 2024, Hsinchu, Taiwan
+- title: Teaching
+  items:
+    - when: "2025"
+      what: Machine Learning, leader of the TA teams
+      where: Prof. Hung-yi Lee
+    - when: "2024"
+      what: Introduction to Generative AI, teaching assistant
+      where: Prof. Hung-yi Lee
+    - when: "2023"
+      what: Machine Learning, teaching assistant
+      where: Prof. Hung-yi Lee
+    - when: "2022"
+      what: Machine Learning, teaching assistant
+      where: Prof. Pei-Yuan Wu
+- title: Service
+  items:
+    - when: "2025"
+      what: Program chair
+      where: ROCLING 2025
+    - when: "2024 to present"
+      what: Reviewer
+      notes:
+        - "Conferences: ICLR (2025, 2026, 2027), NeurIPS (2026), ACL (2025), EMNLP (2025), NAACL (2027), ICASSP (2026, 2027), Interspeech (2025, 2026), ASRU (2025), SLT (2024, 2026), ROCLING (2025)"
+        - "Journals: IEEE Open Journal of Signal Processing (2024), ACML Journal Track (2025), Neural Networks (2025), TASLP (2025)"
+        - "Workshop: SynData4GenAI (2024)"

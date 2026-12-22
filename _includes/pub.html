@@ -1,0 +1,6 @@
+{% capture me %}<strong>{{ site.title }}</strong>{% endcapture %}{% assign p = include.p %}<article class="pub" data-topics="{{ p.topics | join: ' ' }}">
+  <h3><a href="https://arxiv.org/abs/{{ p.arxiv }}">{{ p.title }}</a></h3>
+  <p class="authors">{{ p.authors | replace: site.title, me }}</p>
+  <p class="meta"><span class="venue">{{ p.venue }}</span> <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% for l in p.links %} <a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>
+  {% if include.summary %}<p class="summary">{{ p.summary }}</p>{% endif %}
+</article>

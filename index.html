@@ -1,0 +1,32 @@
+---
+layout: default
+---
+<section class="hero">
+  <div>
+    <h1>{{ site.title }}{% if site.name_zh != "" %} <span lang="zh-Hant">{{ site.name_zh }}</span>{% endif %}</h1>
+    <p class="role">{% include todo.html text=site.position %}<br>
+    Speech Processing and Machine Learning Laboratory, National Taiwan University</p>
+    <p class="lead">My research focuses on large audio-language models, including their evaluation, reasoning, robustness, and interpretability.</p>
+    <p>I am advised by <a href="https://speech.ee.ntu.edu.tw/~hylee/index.php">Prof. Hung-yi Lee</a>. Before the Ph.D., I received my B.S. from National Taiwan University with a double major in Physics and Electrical Engineering.</p>
+    {% include links.html %}
+  </div>
+  <div class="photo">{% if site.photo != "" %}<img src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.title }}">{% else %}<span aria-hidden="true">CK</span>{% endif %}</div>
+</section>
+<div class="strip">{% include neurons.svg %}</div>
+
+<section class="row">
+  <h2>News</h2>
+  <ul class="news">
+  {% for n in site.data.news %}<li><time>{{ n.date }}</time><span>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+  {% endfor %}</ul>
+</section>
+
+<section class="row">
+  <h2>Selected publications</h2>
+  <div>
+  {% for p in site.data.publications %}{% if p.selected %}
+    {% include pub.html p=p summary=true %}
+  {% endif %}{% endfor %}
+    <p><a href="{{ '/publications/' | relative_url }}">See all publications</a></p>
+  </div>
+</section>
