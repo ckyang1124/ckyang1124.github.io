@@ -10,7 +10,7 @@
 <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,6 +30,7 @@
 {{ content }}
 </main>
 <footer class="wrap"><p>© {{ site.time | date: "%Y" }} {{ site.title }}</p></footer>
+<script src="{{ '/assets/js/pubs.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script>
 (function () {
   var root = document.documentElement, b = document.querySelector('.theme');

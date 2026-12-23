@@ -1,6 +1,9 @@
-{% capture me %}<strong>{{ site.title }}</strong>{% endcapture %}{% assign p = include.p %}<article class="pub" data-topics="{{ p.topics | join: ' ' }}">
-  <h3><a href="https://arxiv.org/abs/{{ p.arxiv }}">{{ p.title }}</a></h3>
-  <p class="authors">{{ p.authors | replace: site.title, me }}</p>
-  <p class="meta"><span class="venue">{{ p.venue }}</span> <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% for l in p.links %} <a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>
-  {% if include.summary %}<p class="summary">{{ p.summary }}</p>{% endif %}
+{% capture me %}<strong>{{ site.title }}</strong>{% endcapture %}{% assign p = include.p %}<article class="pub{% if include.summary and p.figure %} with-figure{% endif %}" data-topics="{{ p.topics | join: ' ' }}">
+  {% if include.summary and p.figure %}{% capture img %}{{ '/assets/img/publications/' | append: p.figure.file | relative_url }}{% endcapture %}<a class="figure" href="{{ img }}" aria-label="Enlarge figure: {{ p.title | escape }}"><img src="{{ img }}" width="{{ p.figure.width }}" height="{{ p.figure.height }}" alt="{{ p.figure.alt | escape }}" loading="lazy"></a>{% endif %}
+  <div>
+    <h3><a href="https://arxiv.org/abs/{{ p.arxiv }}">{{ p.title }}</a></h3>
+    <p class="authors">{{ p.authors | replace: site.title, me }}</p>
+    <div class="meta"><span class="venue">{{ p.venue }}</span> <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% for l in p.links %} <a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}{% if include.bib and p.bibtex %} <details class="bib"><summary>BibTeX</summary><div><button type="button" class="copy" hidden>Copy</button><pre tabindex="0">{{ p.bibtex | strip | escape }}</pre></div></details>{% endif %}</div>
+    {% if include.summary %}<p class="summary">{{ p.summary }}</p>{% endif %}
+  </div>
 </article>

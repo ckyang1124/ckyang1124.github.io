@@ -24,9 +24,24 @@ layout: default
 <section class="row">
   <h2>Selected publications</h2>
   <div>
+    <p class="note first">*, †, ‡ Equal contribution among authors sharing a symbol</p>
   {% for p in site.data.publications %}{% if p.selected %}
-    {% include pub.html p=p summary=true %}
+    {% include pub.html p=p summary=true bib=true %}
   {% endif %}{% endfor %}
     <p><a href="{{ '/publications/' | relative_url }}">See all publications</a></p>
   </div>
 </section>
+
+<section class="row">
+  <h2>Talks</h2>
+  <div>{% for t in site.data.talks %}
+    <div class="item">
+      <p class="when">{{ t.date }}</p>
+      <div><h3>{{ t.title }}</h3>
+      <p>{{ t.event }}</p>{% if t.note %}<p class="note-line">{{ t.note }}</p>{% endif %}
+      <p class="meta">{% for l in t.links %}{% if l.url contains '://' %}<a href="{{ l.url }}">{{ l.name }}</a>{% else %}<a href="{{ l.url | relative_url }}">{{ l.name }}</a>{% endif %} {% endfor %}</p></div>
+    </div>{% endfor %}
+  </div>
+</section>
+
+<dialog class="zoom" aria-label="Enlarged figure"><form method="dialog"><button>Close</button></form><img alt=""></dialog>

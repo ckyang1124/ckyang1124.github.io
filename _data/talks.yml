@@ -1,0 +1,13 @@
+# 最新的放最上面
+- title: On the Landscape of Spoken Language Models
+  event: Tutorial at Interspeech 2026, Sydney, Australia
+  date: Sep 2026
+  note: "My part: emerging topics"
+  links:
+    - {name: Website, url: "https://interspeech2026slm.github.io/"}
+    - {name: Slides, url: "https://interspeech2026slm.github.io/assets/slides/interspeech-2026-slm-tutorial.pdf"}
+- title: Advancement in Fine-Tuning and Alignment Techniques of Large Language Models
+  event: Tutorial at TAAI 2024, Hsinchu, Taiwan
+  date: Dec 2024
+  links:
+    - {name: Slides, url: "/assets/pdf/taai2024-tutorial.pdf"}

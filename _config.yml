@@ -1,6 +1,6 @@
 # ===== 個人資料：先改這裡 =====
 title: Chih-Kai Yang
-name_zh: ""            # 中文姓名，留空就不顯示
+name_zh: "楊智凱"            # 中文姓名，留空就不顯示
 position: "Ph.D. student"
 description: Chih-Kai Yang works on large audio-language models at National Taiwan University.
 email: "f12921119@ntu.edu.tw"              # 例如 you@ntu.edu.tw，留空就不顯示
@@ -12,7 +12,7 @@ links:                 # url 留空的項目不會顯示
   - {name: GitHub, url: "https://github.com/ckyang1124"}
   - {name: X, url: "https://x.com/ckyang_1124"}
   - {name: Hugging Face, url: ""}
-  - {name: LinkedIn, url: ""}
+  - {name: LinkedIn, url: "https://www.linkedin.com/in/chih-kai-yang-82201a221/"}
 
 # ===== 網站設定 =====
 url: "https://ckyang1124.github.io"

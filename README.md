@@ -14,6 +14,8 @@ GitHub Pages 會自動建置，不需要安裝任何東西。
 | 姓名、職稱、email、照片、連結、CV PDF | `_config.yml` |
 | 首頁簡介 | `index.html` |
 | 論文 | `_data/publications.yml` |
+| 演講 | `_data/talks.yml` |
+| 精選論文配圖 | `assets/img/publications/` |
 | 最新消息 | `_data/news.yml` |
 | CV 頁 | `_data/cv.yml` |
 | 顏色 | `assets/css/style.css` 最上方的 `:root` |
